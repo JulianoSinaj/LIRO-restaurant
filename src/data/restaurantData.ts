@@ -375,11 +375,11 @@ export const menu: MenuCategory[] = [
       },
       {
         name: { sq: "Verë shtëpie – 250ml", en: "Local wine 250ml" },
-        price: 250,
+        price: 300,
       },
       {
         name: { sq: "Verë shtëpie – 500ml", en: "Local wine 500ml" },
-        price: 400,
+        price: 600,
       },
       {
         name: { sq: "Chianti 300ml", en: "Chianti 300ml" },
@@ -419,10 +419,6 @@ export const menu: MenuCategory[] = [
     id: "birra",
     label: { sq: "Birra", en: "Beer" },
     items: [
-      {
-        name: { sq: "Elbar", en: "Elbar" },
-        price: 150,
-      },
       {
         name: { sq: "Peroni", en: "Peroni" },
         price: 200,
