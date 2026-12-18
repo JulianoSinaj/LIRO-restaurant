@@ -433,11 +433,11 @@ export const menu: MenuCategory[] = [
       },
       {
         name: { sq: "Heineken", en: "Heineken" },
-        price: 250,
+        price: 300,
       },
       {
         name: { sq: "Paulaner", en: "Paulaner" },
-        price: 300,
+        price: 350,
       },
     ],
   },
